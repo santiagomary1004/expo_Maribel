@@ -28,7 +28,6 @@ export const ListaAlumnos = () => {
                         </View>
                     </View>
                 ))}
-
             </ScrollView>
             {/* Cierre de contenido (lista de alumnos) */}
             {/* Inicio de navbar */}
@@ -39,11 +38,11 @@ export const ListaAlumnos = () => {
                 </View>
                 <View style={style.navItem}>
                     <Icon name="save" size={20} color={'#0000'}/>
-                    <Text style={style.navText}>Inicio</Text>
+                    <Text style={style.navText}>Guardar</Text>
                 </View>
                 <View style={style.navItem}>
                     <Icon name="user" size={20} color={'#0000'}/>
-                    <Text style={style.navText}>Inicio</Text>
+                    <Text style={style.navText}>Usuario</Text>
                 </View>
             </View>
             {/* Cierre de navbar */}
@@ -131,5 +130,4 @@ const style = StyleSheet.create({
         color: '#0000',
         marginTop: 4,
     }
-
 });
